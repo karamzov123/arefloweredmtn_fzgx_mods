@@ -1,0 +1,4 @@
+# VS Battle with CPU rivals on.
+vs_racers = 30
+# How good the rivals are: novice, standard, expert, master or gachinko. Remove the # to change it.
+# vs_class = gachinko
