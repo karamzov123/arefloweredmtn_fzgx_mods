@@ -11,7 +11,7 @@ Nothing of the game is in this repository. You need your own disc image.
 1. Copy the folder `fzgx-native/30 Racers VS` into the game's `mods` folder.
 2. Import your disc again.
 
-To change the class of the rivals, edit `rules.txt` in that folder. Mods with rules need a version of FZGX-Native newer than v0.2.5.
+To change the class of the rivals, edit `rules.txt` in that folder. Mods with rules need FZGX-Native v0.2.6 or newer.
 
 ### For GameCube, Wii and Dolphin
 
